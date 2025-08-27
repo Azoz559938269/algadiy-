@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+body{
+  margin:0; padding:0;
+  font-family:'Tajawal',sans-serif;
+  background:linear-gradient(135deg,#2c003e,#4b0073);
+  color:#fff;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:30px;
+}
+
+h1,h2,h3{text-align:center;margin-bottom:15px;}
+input,select{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  font-size:14px;
+}
+button{
+  padding:10px 20px;
+  border-radius:8px;
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+  background:#ffd700;
+  color:#2c003e;
+}
+button:hover{opacity:0.9;}
+.actions{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:20px;}
+#attendance-log{
+  background:rgba(255,255,255,0.1);
+  border-radius:10px;
+  padding:15px;
+  max-height:300px;
+  overflow-y:auto;
+}
+.attendance-entry{
+  display:flex;
+  justify-content:space-between;
+  padding:8px;
+  margin-bottom:5px;
+  background:rgba(0,0,0,0.2);
+  border-radius:5px;
+}
+#month-progress-container{
+  background:rgba(255,255,255,0.1);
+  border-radius:10px;
+  overflow:hidden;
+  height:30px;
+  margin-bottom:15px;
+}
+#month-progress{
+  height:100%;
+  background:linear-gradient(90deg,#2ecc71,#27ae60);
+  width:0%;
+  text-align:center;
+  line-height:30px;
+  font-weight:bold;
+  color:#fff;
+  transition:width 0.5s;
+}
+#employee-table{
+  width:100%;
+  border-collapse:collapse;
+  background:rgba(0,0,0,0.2);
+  border-radius:10px;
+  overflow:hidden;
+}
+#employee-table th,#employee-table td{
+  border:1px solid rgba(255,255,255,0.3);
+  padding:10px;
+  text-align:center;
+}
+#employee-table th{background:rgba(255,215,0,0.2);}
+#qr-scanner{width:100%;margin-top:10px;}
+.admin-card{
+  background:rgba(255,215,0,0.1);
+  border-radius:10px;
+  padding:15px;
+  margin-bottom:15px;
+}
+@media(max-width:700px){.actions{flex-direction:column;}}
